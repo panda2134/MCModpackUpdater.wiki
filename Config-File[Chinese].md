@@ -5,8 +5,8 @@
 * 如何配置
 ### config.json:  
 位处于更新器同目录的Updater文件夹下
-![](https://github.com/panda2134/MCModpackUpdater/blob/master/pic/config1.PNG)
-![](https://github.com/panda2134/MCModpackUpdater/blob/master/pic/config2.PNG)
+![](https://github.com/panda2134/MCModpackUpdater/blob/master/pic/config1.PNG)  
+![](https://github.com/panda2134/MCModpackUpdater/blob/master/pic/config2.PNG)  
 打开将<p>http://example.com/example.json</p>替换为远端json的路径即可
 
 ### version.json

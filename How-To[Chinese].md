@@ -1,2 +1,2 @@
 若是安装了Python的系统请直接拷贝github源文件到整合包根目录并且配置config file
-若是未安装Python的Windows请使用msi包并设置安装到整合包根目录
+若是未安装Python的Windows请使用msi包并设置安装到整合包根目录再配置config file

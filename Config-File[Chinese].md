@@ -11,7 +11,7 @@
 
 ### 远端version.json:  
 此文件仅需整合作者配置  
-此文件需上传至HTTP服务器(百度云等也可，只要有直链)  
+此文件需上传至HTTP服务器(其他网盘等也可，只要有直链)  
 ![](https://github.com/panda2134/MCModpackUpdater/blob/master/pic/remotecfg.PNG)
 url后填写整合包路径(zip压缩包)的直链  
 version填写此版本的整合的版本号  
